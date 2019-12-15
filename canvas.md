@@ -2,7 +2,8 @@ Canvas: drawing board
 
 ### canvas.color ###
 
-canvas.color = n
+  canvas.color = n
+
 n : integer
 
 canvas.color = 0xffffffff
