@@ -1,6 +1,14 @@
-Canvas drawing object board
+Canvas: drawing board
 
-### Canvas.Point ###
+### canvas.color ###
+
+canvas.color = n
+n : integer
+
+canvas.color = 0xffffffff
+canvas.color = colors.red
+
+### canvas.point ###
 
 Drawing one pixel at given coordinate 
 
@@ -8,7 +16,7 @@ Drawing one pixel at given coordinate
 
 x, y : integer
 
-### Canvas.Line ###
+### canvas.line ###
 
 Drawing line from point to point, if you omitted start point, it will draw to point given.
 
