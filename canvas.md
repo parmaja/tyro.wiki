@@ -19,3 +19,9 @@ x, y : integer
 
 x1, y1, x2, y2 : integer
 
+### canvas.circle  ###
+
+canvas.circle(x, y, r, fill)        
+x, y: number
+r: number 
+fill: boolean, fill circle with color, default is false
